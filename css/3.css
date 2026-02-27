@@ -1,0 +1,214 @@
+* {
+    margin : 0 auto;
+    padding : 0;
+}
+header {
+    position : relative;
+    width : 1200px;
+    height : 100px;
+    z-index : 1;
+}
+section {
+    position : relative;
+    width : 1200px;
+    height : 500px;
+}
+#layer-wrap {
+    display : none;
+    position : absolute;
+    width : 600px;
+    height : 500px;
+    background-color : #ffffff;
+    border : solid 3px #000000;
+    top : 150px;
+    left : 50%;
+    transform : translate(-50%,0);
+}
+#notice-title {
+    font-size : 22px;
+    font-weight : bold;
+    text-align : center;
+}
+#notice-text {
+    padding-left : 15px;
+    font-size : 13pt;
+}
+#close {
+    position : absolute;
+    font-size : 15px;
+    width : 60px;
+    bottom : 20px;
+    left : 50%;
+    transform : translate(-50%,0);
+}
+.imgs {
+    position : relative;
+    width : 1200px;
+    height : 300px;
+}
+.imgs>img {
+    position : absolute;
+    width : 100%;
+    left : 0;
+}
+.contents {
+    position : relative;
+    width : 400px;
+    height : 200px;
+    float : left;
+}
+#tab>li {
+    width : 100px;
+    float : left;
+}
+#tab>li>a {
+    width : 100px;
+    height : 40px;
+    display : flex;
+    align-items : center;
+    justify-content : center;
+}
+.on-click {
+    background-color : #cccc80;
+    color : #ffffff;
+}
+.contetns>div {
+    position : absolute;
+    width : 100px;
+    height : 150px;
+    top : 40px;
+    clear : both;
+}
+#notice {
+    position : absolute;
+    width : 400px;
+    height : 160px;
+    top : 40px;
+}
+#notice>ol>li>a {
+    display : block;
+    width : 380px;
+    height : 32px;
+    justify-content : left;
+}
+#gallery {
+    position : absolute;
+    display : none;
+    width : 400px;
+    height : 160px;
+    top : 40px;
+}
+#gallery>ul {
+    margin-top : 40px;
+}
+#gallery>ul>li {
+    width : 100px;
+    height : 40px;
+    overflow : hidden;
+    padding : 10px;
+    float : left;
+}
+span {
+    position : absolute;
+}
+#span1 {
+    right : 30px;
+}
+#span2 {
+    right : 40px;
+    bottom : 40px;
+    color : #ffffff;
+}
+footer {
+    position : relative;
+    width : 1200px;
+    height : 100px;
+}
+#footer1 {
+    position : absolute;
+    width : 200px;
+    height : 40px;
+    top : 50px;
+    left : 100px;
+    transform : translate(-50%,-50%);
+}
+#footer2 {
+    position : absolute;
+    width : 1000px;
+    height : 50px;
+    top : 0;
+    left : 200px;
+}
+#footer2>ul {
+    position : absolute;
+    width : 100%;
+    display : flex;
+    top : 25px;
+    left : 50%;
+    transform : translate(-50%,-50%);
+}
+#footer3 {
+    position : absolute;
+    width : 1000px;
+    height : 50px;
+    bottom : 0;
+    left : 200px;
+    text-align : center;
+}
+li {
+    list-style-type: none;
+}
+a {
+    color : #000000;
+    text-decoration: none;
+}
+#logo {
+    position : absolute;
+    width : 200px;
+    height : 40px;
+    top : 50px;
+    left : 100px;
+    transform : translate(-50%,-50%);
+}
+#menu {
+    position : absolute;
+    width : 600px;
+    display : flex;
+    top : 20px;
+    right : 40px;
+}
+#menu>li {
+    width : 150px;
+}
+#menu>li>a {
+    width : 150px;
+    height : 60px;
+    background-color : #ffff80;
+    color : #000000;
+    display : flex;
+    align-items : center;
+    justify-content : center;
+}
+#menu>li:hover>a {
+    background-color : #cccc80;
+    color : #ffffff;
+}
+.sub-menu {
+    display : none;
+}
+.sub-menu>li {
+    width : 150px;
+}
+.sub-menu>li>a {
+    width : 150px;
+    height : 60px;
+    background-color : #ffff80;
+    color : #000000;
+    display : flex;
+    align-items : center;
+    justify-content : center;
+}
+.sub-menu>li:hover>a {
+    background-color : #cccc80;
+    color : #ffffff;
+}
